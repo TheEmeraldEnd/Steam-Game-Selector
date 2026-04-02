@@ -1,0 +1,2 @@
+{"gameName":"Pirate101","executablePath":"C:\\ProgramData\\KingsIsle Entertainment\\Pirate101\\Pirate101.exe"}
+{"gameName":"Wizard101","executablePath":"C:\\ProgramData\\KingsIsle Entertainment\\Wizard101\\Wizard101.exe"}

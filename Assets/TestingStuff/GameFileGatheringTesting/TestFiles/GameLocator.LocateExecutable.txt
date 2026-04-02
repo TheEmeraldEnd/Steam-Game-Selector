@@ -1,0 +1,1 @@
+//Use this to locate the application of a specific game(please place inside of the game)[DELETE CONTENTS WHEN COPIED INTO GAME]
